@@ -149,3 +149,7 @@ Output:
 ## 💡 Architecture & Framing Disclosure
 
 *Note for Hackathon Judges*: The iGOT Karmayogi course catalog data (`mock_courses.json`) and MoSPI official competency nodes are modeled based on published civil service capacity building guidelines. Since iGOT Karmayogi does not currently provide an open public API for external sandbox integrations, our system maps course IDs against competency node requirements using structured JSON specifications following official architecture standards.
+---
+> Last updated: 7 Dec 2026
+> Status: Actively maintained.
+> Focus: Clean code & clear docs.
